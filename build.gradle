@@ -2,7 +2,7 @@ plugins {
     id 'net.fabricmc.fabric-loom' version '1.19.4'
 }
 
-version = '1.0.0'
+version = '1.0.1'
 group = 'com.skript.autohotbarfairplay'
 
 repositories {

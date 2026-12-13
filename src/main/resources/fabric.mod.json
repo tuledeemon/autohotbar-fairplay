@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "autohotbar_fairplay",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"name": "AutoHotbar Fairplay",
 	"description": "Anticheat-friendly companion to AutoHotbar. Same rule system, but never swaps slots automatically — opens your inventory and shows which hotbar key matches each item so you place them yourself.",
 	"authors": [
